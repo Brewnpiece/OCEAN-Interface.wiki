@@ -8,5 +8,4 @@ Link Resources:
 [OCEAN v1.4.0 2024 Duluth Historic](https://docs.google.com/spreadsheets/d/1RZ5-rXnpCUeVBuPtcVMiB1cZPAHT2PuoaT8XHBscEjE/edit?usp=sharing)
 [ALPHA Match Interface](https://docs.google.com/forms/d/e/1FAIpQLSdwnc1eARlUY1N8N05KHvWcIVpPPE8f2KJ-AHSi_dIiGahWPQ/viewform)
 [ALPHA Pit Interface](https://docs.google.com/forms/d/e/1FAIpQLScWeaS-rndbMVEOTe33SpN0v7y4_Mvn2f5fsWN3vwhg45XjLg/viewform)
-[Current Testing Sheet](https://docs.google.com/spreadsheets/d/1cfX-DFJztQHbmyyHzMJPPQQFesJ4n5sVHD4QTXu0AA4/edit?usp=sharing)
 
